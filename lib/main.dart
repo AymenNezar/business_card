@@ -9,7 +9,7 @@ class BusniessCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home:Scaffold(
+      home: Scaffold(
         backgroundColor: const Color(0xFF2F3C69),
         body: Column(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -63,7 +63,7 @@ class BusniessCard extends StatelessWidget {
                       flex: 1,
                     ),
                     Text(
-                      '(967)  777707808',
+                      '(386)  789 3006',
                       style: TextStyle(fontSize: 22),
                     ),
                     Spacer(flex: 9),
